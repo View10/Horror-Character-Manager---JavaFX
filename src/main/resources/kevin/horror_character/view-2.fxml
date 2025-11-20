@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="560.0" prefWidth="429.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="kevin.horror_character.Controller2">
+   <children>
+      <VBox alignment="CENTER" prefHeight="79.0" prefWidth="541.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Label alignment="CENTER" prefHeight="43.0" prefWidth="435.0" text="New" textFill="RED">
+               <font>
+                  <Font name="YouMurderer BB" size="39.0" />
+               </font>
+            </Label>
+            <Label text="Horror Character">
+               <font>
+                  <Font name="Crimes Times Six" size="30.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="-1.0" layoutY="82.0" prefHeight="428.0" prefWidth="430.0">
+         <children>
+            <ComboBox fx:id="type" prefHeight="26.0" prefWidth="442.0" promptText="Type">
+               <VBox.margin>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </VBox.margin>
+            </ComboBox>
+            <HBox alignment="CENTER" prefHeight="77.0" prefWidth="430.0" spacing="30.0">
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+               <children>
+                  <VBox alignment="CENTER" prefHeight="60.0" prefWidth="190.0">
+                     <children>
+                        <Label prefHeight="18.0" prefWidth="236.0" text="Name">
+                           <font>
+                              <Font name="Verdana" size="12.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="name" promptText="&quot;Leonardo&quot;" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" prefHeight="60.0" prefWidth="190.0">
+                     <children>
+                        <Label prefHeight="18.0" prefWidth="216.0" text="Health Points">
+                           <font>
+                              <Font name="Verdana" size="12.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="health" promptText="&quot;10000&quot;" />
+                     </children>
+                  </VBox>
+               </children></HBox>
+            <HBox alignment="CENTER" prefHeight="40.0" prefWidth="430.0">
+               <children>
+                  <Label alignment="CENTER" prefHeight="18.0" prefWidth="477.0" text="Vulnerabilities" textAlignment="CENTER">
+                     <font>
+                        <Font size="17.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="55.0" prefWidth="430.0" spacing="30.0">
+               <children>
+                  <ComboBox fx:id="vul1" prefWidth="190.0" promptText="#1" />
+                  <ComboBox fx:id="vul2" prefWidth="190.0" promptText="#2" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="52.0" prefWidth="430.0" spacing="30.0">
+               <children>
+                  <ComboBox fx:id="vul3" prefWidth="190.0" promptText="#3" />
+                  <ComboBox fx:id="vul4" prefWidth="190.0" promptText="#4" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </HBox>
+         </children></VBox>
+      <HBox alignment="CENTER" layoutY="350.0" prefHeight="50.0" prefWidth="350.0" spacing="20.0" AnchorPane.bottomAnchor="-0.3999999999999986" AnchorPane.leftAnchor="-0.39999999999997726" AnchorPane.rightAnchor="-0.39999999999997726">
+         <children>
+            <Button fx:id="cancel" alignment="CENTER" mnemonicParsing="false" onAction="#switchToMainScene" prefHeight="30.0" prefWidth="102.0" text="Cancel">
+               <font>
+                  <Font name="Verdana" size="12.0" />
+               </font>
+            </Button>
+            <Button fx:id="add" alignment="CENTER" mnemonicParsing="false" onAction="#addHorrorCharacter" prefHeight="30.0" prefWidth="102.0" text="Add" textFill="RED">
+               <font>
+                  <Font name="YouMurderer BB" size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>
